@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Identity Display</title>
+</head>
+<body>
+
+<h2>My Identity Information</h2>
+
+<div id="output"></div>
+
+<script>
+  let identity = [
+    "Name: SHUKULANI",
+    "Type: IAM STUDENT",
+    "AGE:15",
+    "TRADE: L3 SWD"
+  ];
+
+  let output = "";
+
+  for (let i = 0; i < identity.length; i++) {
+    output += identity[i] + "<br>";
+  }
+
+  document.getElementById("output").innerHTML = output;
+</script>
+
+</body>
+</html>
